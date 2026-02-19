@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "236881026082",
+    "firebase_url": "https://prueba-con-acbae-default-rtdb.firebaseio.com",
+    "project_id": "prueba-con-acbae",
+    "storage_bucket": "prueba-con-acbae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236881026082:android:89f904e99f96ae4e5cfe7b",
+        "android_client_info": {
+          "package_name": "com.example.prueba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlkCPz3Db6aynywHQ0OaovnUg5jv4Ab4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
